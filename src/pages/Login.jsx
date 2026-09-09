@@ -28,16 +28,17 @@ function Login() {
 
       const data = await response.json();
       localStorage.setItem('token', data.token);
-      navigate('/home');
+
+      if (data.mustChangePassword) {
+        navigate('/change-password');
+      } else {
+        navigate('/home');
+      }
     } catch (err) {
       setError(err.message || 'Something went wrong. Please try again.');
     } finally {
       setLoading(false);
     }
-  };
-
-  const handleGoogleLogin = () => {
-    window.location.href = 'http://localhost:8080/oauth2/authorization/google';
   };
 
   return (
@@ -78,16 +79,8 @@ function Login() {
           </button>
         </form>
 
-        <div className="divider">
-          <span>or</span>
-        </div>
-
-        <button onClick={handleGoogleLogin} className="google-button" type="button">
-          Continue with Google
-        </button>
-
         <p className="signup-prompt">
-          Don't have an account? <Link to="/signup">Create one</Link>
+          Are you an admin? <Link to="/admin/login">Login here</Link>
         </p>
       </div>
     </div>
