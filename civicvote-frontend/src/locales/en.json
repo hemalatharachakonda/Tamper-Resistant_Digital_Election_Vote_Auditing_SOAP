@@ -1,0 +1,172 @@
+{
+  "common": {
+    "logOut": "Log out",
+    "back": "Back",
+    "loading": "Loading...",
+    "somethingWrong": "Something went wrong. Please try again.",
+    "save": "Save",
+    "cancel": "Cancel"
+  },
+  "navbar": {
+    "brand": "CivicVote",
+    "brandAdmin": "CivicVote Admin",
+    "dashboard": "Dashboard",
+    "createElection": "Create Election",
+    "manageElections": "Manage Elections",
+    "manageVoters": "Manage Voters",
+    "results": "Results",
+    "home": "Home",
+    "pastResults": "Past Results"
+  },
+  "login": {
+    "title": "CivicVote",
+    "subtitle": "Sign in to cast your vote",
+    "email": "Email",
+    "password": "Password",
+    "forgotPassword": "Forgot password?",
+    "logIn": "Log In",
+    "signingIn": "Signing in...",
+    "adminPrompt": "Are you an admin?",
+    "adminLoginHere": "Login here"
+  },
+  "adminLogin": {
+    "title": "CivicVote Admin",
+    "subtitle": "Sign in to manage elections",
+    "voterPrompt": "Not an admin?",
+    "voterLoginHere": "Voter login"
+  },
+  "forgotPassword": {
+    "title": "Forgot password",
+    "subtitle": "We'll email an OTP to your registered address",
+    "emailLabel": "Registered email",
+    "sendOtp": "Send OTP",
+    "sendingOtp": "Sending OTP...",
+    "backToLogin": "Back to login"
+  },
+  "verifyOtp": {
+    "title": "Verify OTP",
+    "subtitle": "Enter the code sent to",
+    "otpLabel": "6-digit OTP",
+    "verify": "Verify OTP",
+    "verifying": "Verifying...",
+    "resend": "Resend OTP"
+  },
+  "resetPassword": {
+    "title": "Set a new password",
+    "subtitle": "Choose a new password for your account",
+    "newPassword": "New password",
+    "confirmPassword": "Confirm password",
+    "reset": "Reset password",
+    "saving": "Saving...",
+    "mismatch": "Passwords do not match"
+  },
+  "changePassword": {
+    "title": "Change your password",
+    "subtitle": "This is your first login — set a new password to continue",
+    "continue": "Continue"
+  },
+  "voterHome": {
+    "title": "Active elections",
+    "subtitle": "Elections currently open for you to vote in",
+    "empty": "No active elections right now. Check back later.",
+    "closes": "Closes",
+    "closed": "Closed",
+    "castVote": "Cast vote",
+    "recentlyClosed": "Recently closed",
+    "pastResults": "Past results"
+  },
+  "electionDetail": {
+    "selectCandidate": "Select a candidate",
+    "castVote": "Cast vote",
+    "submitting": "Submitting...",
+    "alreadyVoted": "You have already voted in this election"
+  },
+  "voteConfirmation": {
+    "title": "Vote recorded",
+    "message": "Your vote has been submitted successfully. Results will be available once this election closes.",
+    "backHome": "Back to home"
+  },
+  "pastResults": {
+    "title": "Past results",
+    "subtitle": "Results for elections you were eligible to vote in",
+    "empty": "No closed elections yet.",
+    "viewResults": "View results",
+    "backToList": "Back to list"
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "subtitle": "Overview of all elections",
+    "upcoming": "Upcoming elections",
+    "active": "Active elections",
+    "closed": "Closed elections",
+    "voters": "Total registered voters"
+  },
+  "createElection": {
+    "title": "Create election",
+    "subtitle": "Set up a new election and its candidates",
+    "electionTitle": "Election title",
+    "electionType": "Election type",
+    "political": "Political",
+    "organization": "Organization",
+    "state": "State",
+    "organizationName": "Organization name",
+    "year": "Year",
+    "startDate": "Start date",
+    "endDate": "End date",
+    "description": "Description (optional)",
+    "addNewParty": "Add a new party",
+    "partyName": "Party name",
+    "leaderName": "Leader name",
+    "symbol": "Symbol",
+    "addParty": "Add party",
+    "adding": "Adding...",
+    "candidates": "Candidates",
+    "candidateName": "Candidate name",
+    "party": "Party",
+    "selectParty": "Select a party",
+    "constituency": "Constituency (optional)",
+    "photo": "Photo",
+    "removeCandidate": "Remove candidate",
+    "addAnotherCandidate": "+ Add another candidate",
+    "submit": "Create election",
+    "creating": "Creating...",
+    "success": "Election created successfully."
+  },
+  "manageElections": {
+    "title": "Manage elections",
+    "subtitle": "Elections can only be edited or deleted before they start",
+    "empty": "No elections created yet.",
+    "edit": "Edit",
+    "delete": "Delete",
+    "confirmDelete": "Delete this election? This cannot be undone."
+  },
+  "manageVoters": {
+    "title": "Manage voters",
+    "subtitle": "Add voters and control who can log in",
+    "addVoter": "Add a voter",
+    "fullName": "Full name",
+    "email": "Email",
+    "stateHelp": "State (for political elections)",
+    "orgHelp": "Organization (for organization elections, optional)",
+    "add": "Add voter",
+    "adding": "Adding...",
+    "addedSuccess": "Voter added — a temporary password has been emailed to them.",
+    "allVoters": "All voters",
+    "empty": "No voters added yet.",
+    "active": "Active",
+    "inactive": "Inactive",
+    "deactivate": "Deactivate",
+    "reactivate": "Reactivate"
+  },
+  "results": {
+    "title": "Results",
+    "subtitle": "All elections, active and closed",
+    "viewResults": "View results",
+    "exportPdf": "Export as PDF",
+    "exporting": "Exporting...",
+    "turnout": "Turnout",
+    "eligibleVoters": "eligible voters",
+    "leading": "Leading",
+    "votes": "votes"
+  }
+}
